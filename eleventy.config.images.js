@@ -1,5 +1,9 @@
+const fs = require("fs/promises");
 const path = require("path");
 const eleventyImage = require("@11ty/eleventy-img");
+
+// Outside of the output, so that a build that starts with an empty output need not resize again.
+const IMAGE_CACHE = ".cache/img";
 
 module.exports = eleventyConfig => {
   function relativeToPublicPath(relativeFilePath) {
@@ -21,7 +25,8 @@ module.exports = eleventyConfig => {
     let metadata = await eleventyImage(file, {
       widths: widths || ["auto"],
       formats,
-      outputDir: path.join(eleventyConfig.dir.output, "img"), // Advanced usage note: `eleventyConfig.dir` works here because we’re using addPlugin.
+      outputDir: IMAGE_CACHE,
+      urlPath: "/img/",
     });
 
     // TODO loading=eager and fetchpriority=high
@@ -41,5 +46,11 @@ module.exports = eleventyConfig => {
     };
 
     return eleventyImage.generateHTML(metadata, imageAttributes, options);
+  });
+
+  // A passthrough copy could run before the images are there.
+  eleventyConfig.on("eleventy.after", async ({ dir }) => {
+    await fs.mkdir(IMAGE_CACHE, { recursive: true });
+    await fs.cp(IMAGE_CACHE, path.join(dir.output, "img"), { recursive: true });
   });
 };
