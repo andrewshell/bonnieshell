@@ -1,4 +1,10 @@
 {
   "build": "npm run build",
-  "output": "_site"
+  "output": "_site",
+  "collections": {
+    "stories": {
+      "folder": "story",
+      "fields": { "title": "text" }
+    }
+  }
 }
