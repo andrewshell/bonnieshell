@@ -8,6 +8,9 @@ When I was seventeen there was an ad in the newspaper that this famous seamstres
 
 The classes were once a week and I was able to get there on the el-train from where I worked.  She taught that the more difficult the project, the more you learn.  So my very first sewing project was a fully lined wool suit with bound buttonholes.  I got to really like sewing and from that time on, I made all my own clothes.  My dad made some sewing tables for us and I bought my own sewing machine.
 
+![Bonnie standing with her hands clasped, in a light green and pink plaid puff-sleeve top and light green pants](/assets/img/bonnie-ottawa-avenue.jpg)
+*Bonnie in her late teens at the family's house on Ottawa Avenue, in an outfit she probably sewed herself.*
+
 I liked the fact that no one ever had the same dress that I had.  Two girls that I worked with also sewed, so as an experiment, we all made the same dress with different fabrics and wore them to work on the same day.  No one noticed, and we were all complimented on our dresses that day.  We all had a good laugh.
 
 As time went on several people suggested that the fact I liked to sew, maybe I should buy my own fabric shop.  I mulled it over for a while and then decided to do something about it.  My dad was very supportive of my decision.  He went "shop hunting" with me and gave me advice on locations and financing.  I finally found a shop that was for sale in a little town south of Chicago called Wheaton, Illinois.
