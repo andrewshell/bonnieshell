@@ -1,21 +1,24 @@
----
-title: Bonnie Shell's Life Stories
----
 <!doctype html>
 <html lang="en-us" dir="ltr">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ title }}</title>
+    {%- set name = site.name | curlyApostrophes %}
+    <title>{% if title %}{{ title | curlyApostrophes }} · {% endif %}{{ name }}</title>
+    <meta property="og:site_name" content="{{ name }}">
+    <meta property="og:title" content="{{ (title or site.name) | curlyApostrophes }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ site.address }}{{ page.url }}">
+    <meta property="og:image" content="{{ site.address }}/assets/portrait/link-preview.jpg">
+    <meta property="og:image:alt" content="Bonnie Shell">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/assets/portrait/face.jpg">
+    <link rel="apple-touch-icon" href="/assets/portrait/face.jpg">
+    <link rel="preload" href="/assets/fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/style.css">
   </head>
   <body>
-    <header>
-      <h1>{{ title }}</h1>
-    </header>
-    <main>
-      {{ content | safe }}
-    </main>
+    {{ content | safe }}
     <footer>
       &copy; 2024, Bonnie Shell
     </footer>

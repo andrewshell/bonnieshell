@@ -29,12 +29,12 @@ module.exports = eleventyConfig => {
       urlPath: "/img/",
     });
 
-    // TODO loading=eager and fetchpriority=high
     let imageAttributes = {
       alt,
       sizes,
       itemprop: "contentUrl",
-      loading: "lazy",
+      loading: "eager",
+      fetchpriority: "high",
       decoding: "async",
     };
 

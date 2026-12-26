@@ -1,0 +1,19 @@
+<header class="masthead">
+  <h1>{{ site.name | curlyApostrophes }}</h1>
+  {% image "/assets/img/RIZ_0416.jpg", "Bonnie Shell", [500, 1000], "(min-width: 44rem) 20rem, 90vw" %}
+  <p><a href="/story/{{ sections[0].stories[0].slug }}/">Start with the first story</a></p>
+</header>
+<main>
+{%- set number = 1 %}
+{%- for section in sections %}
+  <section>
+    <h2 id="{{ section.title | slugify }}">{{ section.title }}</h2>
+    <ol start="{{ number }}">
+    {%- for story in section.stories %}
+      <li><a href="/story/{{ story.slug }}/">{{ story.title | curlyApostrophes }}</a></li>
+    {%- endfor %}
+    </ol>
+  </section>
+  {%- set number = number + section.stories.length %}
+{%- endfor %}
+</main>

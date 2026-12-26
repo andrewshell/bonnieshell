@@ -1,24 +1,23 @@
-<!doctype html>
-<html lang="en-us" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ title }}</title>
-    <link rel="stylesheet" href="/assets/style.css">
-  </head>
-  <body>
-    <header>
-      <p><a href="/">Bonnie Shell's Life Stories</a></p>
-      <h1>{{ title }}</h1>
-    </header>
-    <main>
-      {{ content | safe }}
-    </main>
-{%- if next %}
-    <nav><a rel="next" href="/story/{{ next.slug }}/">{{ next.title }}</a></nav>
+---
+layout: page.njk
+---
+<main>
+  <h1>{{ title | curlyApostrophes }}</h1>
+  {%- if place %}
+  <p class="place">Story {{ place.number }} of {{ place.total }} in <a href="/#{{ place.section | slugify }}">{{ place.section }}</a></p>
+  {%- endif %}
+  {{ content | safe }}
+</main>
+<nav class="onward" aria-label="More stories">
+{%- if place.next %}
+  <a class="next" rel="next" href="/story/{{ place.next.slug }}/"><span>Next story</span> {{ place.next.title | curlyApostrophes }}</a>
+{%- elif place %}
+  <p>This is the last story.</p>
 {%- endif %}
-    <footer>
-      &copy; 2024, Bonnie Shell
-    </footer>
-  </body>
-</html>
+  <ul>
+{%- if place.previous %}
+    <li><a rel="prev" href="/story/{{ place.previous.slug }}/">Previous story</a></li>
+{%- endif %}
+    <li><a href="/">All stories</a></li>
+  </ul>
+</nav>
