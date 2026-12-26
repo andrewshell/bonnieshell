@@ -211,6 +211,26 @@ main > h1:has(+ .place) {
   font-size: 0.85rem;
 }
 
+/* A photo in a story, with its caption in italics on the next line */
+
+main p:has(> img) {
+  margin: 1.75rem 0;
+}
+
+main p > img {
+  max-height: 36rem;
+  border-radius: 4px;
+}
+
+main p > img + em {
+  display: block;
+  margin-top: 0.6rem;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  font-style: normal;
+  line-height: 1.45;
+}
+
 .onward {
   margin-top: 3.5rem;
 }
@@ -276,5 +296,9 @@ main > h1:has(+ .place) {
 
   h1, h2 {
     break-after: avoid;
+  }
+
+  main p:has(> img) {
+    break-inside: avoid;
   }
 }

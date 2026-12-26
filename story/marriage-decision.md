@@ -8,6 +8,9 @@ When I was thirty-five years old, I ran into a long-time friend and was surprise
 
 John had been married before, so we could not get married in the Church right away, so we got married in a civil ceremony and had our marriage blessed in the Church several years after John got an annulment.
 
+![Bonnie in a veil with a bouquet of white flowers, seated with three women in long dresses, and four men in dark suits standing behind them](/assets/img/bonnie-john-wedding.jpg)
+*Bonnie and John's wedding, with John's siblings and their spouses.*
+
 John had four children from his first marriage, so I had an instant family. Unfortunately, his ex-wife was very difficult to get along with, and we did not get visitation with the children when we were supposed to. After five years of court visits and many canceled visitations, his ex wanted the children to be adopted by her third husband.
 
 After one planned visit, we went with a police escort, and she slammed the door on the officer. John decided it was better for the children to accept his ex's demands and agree to the adoption.

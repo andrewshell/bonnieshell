@@ -8,6 +8,9 @@ In 1975 I started to date John.  We decided to get married, and seeing that we b
 
 John was lucky to find a job in Madison and started working in January 1978.  He lived with my parents until our house was finished.  I stayed in Chicago because we had a lease on our apartment until May 1st, and I had a job.  We took turns seeing each other on weekends.
 
+![Bonnie in a teal dress smiling from a folding chair, and John relaxing on a plaid couch, with guests around a dining table behind them](/assets/img/bonnie-john-edgerton.jpg)
+*Bonnie and John with guests at their house in Edgerton, probably in 1989.*
+
 The fact that I owned my own business was not a dream; it just happened.
 
 If you can call it a dream, I think I might write a book someday.

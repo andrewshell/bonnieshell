@@ -25,3 +25,6 @@ My grandmother (Mary Garbacz Rejczyk) was a quiet lady. She was very smart. She 
 Grandma loved children and got just as excited with her 19th grandchild as her first. I’m sure she was devastated when they lost their first son (Casimir) to some flu when he was three years old. Grandma could not call a doctor because they had no phone, and Grandpa could not contact the doctor until after work. Jobs were hard to get, and he would have lost his job if he had taken time off to get the doctor before work. By the time the doctor came after work, it was too late. They also lost two sons in WWII (Edwin and Aloysius).
 
 My grandma was very sweet and loving. She always had a hug for us. Seeing her with at least three grandchildren on her lap was not unusual.
+
+![Six women gathered close together indoors, with Busia Rejczyk holding a cane](/assets/img/lucille-sisters-busia.jpg)
+*Grandma (Busia) Rejczyk with five of her daughters. In front, left to right: Harriet, Busia, Lucille (Bonnie's mother), Ann and Theresa. Helen is standing at the back.*

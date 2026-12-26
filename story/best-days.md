@@ -11,3 +11,6 @@ I was happy when I got engaged. My sister ran a bridal shower for me at her hous
 But the most memorable day of my life was finding out I was pregnant. I knew I was and kept going to the doctor's office with my olive jar full of pee. I guess it was too early to tell, and they kept telling me it was negative. The funny thing is that one Saturday, John was going to go past the doctor's office, so I gave him my usual olive jar to drop off at the doctor's office, and when he came home, he said, "Honey, you're pregnant."
 
 The following week, I went to see our dear Dr. Handeyside, and he checked me out and confirmed that we would soon have a blessed event in our family. He said he never saw a forty-year-old woman so excited to be having a baby. Everyone in the waiting room that day knew I was having a baby. I don't think my feet touched the ground as I left the office. I stayed healthy, had an easy delivery, and had a beautiful, bouncy baby boy whom we named Andrew. It's hard to describe the love that fills your heart when you see your child for the first time. That love has just been growing and growing for the past forty years.
+
+![Bonnie in a pink dress, holding baby Andrew in a light blue hat and coat, in front of a brick fireplace](/assets/img/bonnie-baby-andrew.jpg)
+*Bonnie and Andrew at home in Edgerton, probably Easter 1982.*

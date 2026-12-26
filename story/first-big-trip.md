@@ -6,6 +6,9 @@ My family members were not great travelers. My parents were not campers, so summ
 
 I had a great aunt and uncle who had a farm in Baraboo, Wisconsin, and we would go there for a week. Then, my grandfather built a summer cottage in Edgerton, Wisconsin. My dad had a car by then, so we would go for many weekends.
 
+![Bonnie smiling in square sunglasses and a dark sleeveless top, with red farm buildings behind her](/assets/img/bonnie-baraboo-farm.jpg)
+*Bonnie, probably 20 or 21, possibly at the farm in Baraboo.*
+
 My first memorable trip was when my sister and I flew to California to visit my parents’ friends. I was about 17, and my sister was 12. These friends had two daughters and a son. Janet and Diane were about the same age as my sister and me, so we looked forward to this trip.
 
 It was the first time we had flown. We got to O’Hare Airport and found out that our flight was delayed because of mechanical problems. Our parents stayed with us for a while, but they went home not knowing how long the wait would be.

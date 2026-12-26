@@ -18,4 +18,7 @@ Kay married and lived in Illinois.  We got together a few times a year. Mostly f
 
 My very best friend was Marge.  We remained very close for over 50 years.  Marge and I were like sisters.  We both knew each other's relatives and shared many family parties. Marge's family was Irish, and I was always invited to their great St. Patrick's Day parties.  Her dad and Grandpa Dawson, both firefighters, cooked up many pounds of corned beef and cabbage for the celebration. There was much beer and singing going on.  As many close friends do, Marge and I shared many laughs and many tears.  Marge developed many health problems and eventually lost both her legs.  She remained the same jolly person she always was.  She said crying and feeling sorry for herself wouldn't bring her legs back.  Marge died a few years ago, and I miss her very much.
 
+![Marge in an animal-print blouse and Al in suspenders, standing behind young Andrew, who is in a gray suit and teal tie](/assets/img/andrew-first-communion.jpg)
+*Marge and Al, Andrew's godparents, with Andrew on his First Holy Communion, probably in 1989.*
+
 Now in my later years, I have five friends who live in the same town. My new BFFs are Mary, Marge, Lois, Cathy, and Faith.  We try to get together for breakfast once a month to catch up on what is going on in our lives.
