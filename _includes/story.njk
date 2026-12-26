@@ -1,6 +1,3 @@
----
-title: Bonnie Shell's Life Stories
----
 <!doctype html>
 <html lang="en-us" dir="ltr">
   <head>
@@ -17,10 +14,8 @@ title: Bonnie Shell's Life Stories
     <main>
       {{ content | safe }}
     </main>
-{%- if  next %}
-    <nav>
-      {%- if next %}<a rel="next" href="/story/{{ next.slug }}/">{{ next.title }}</a>{% endif %}
-    </nav>
+{%- if next %}
+    <nav><a rel="next" href="/story/{{ next.slug }}/">{{ next.title }}</a></nav>
 {%- endif %}
     <footer>
       &copy; 2024, Bonnie Shell
