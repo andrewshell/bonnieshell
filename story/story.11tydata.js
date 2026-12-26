@@ -1,21 +1,12 @@
-function storyIndex(stories, fileSlug) {
-  return stories.findIndex((story) => {
-    return story.slug === fileSlug;
-  })
+function storyAfter(sections, slug) {
+  const stories = sections.flatMap((section) => section.stories);
+  const index = stories.findIndex((story) => story.slug === slug);
+  return index === -1 ? undefined : stories[index + 1];
 }
 
 module.exports = {
   layout: 'story.njk',
   eleventyComputed: {
-    next: (data) => {
-      const idx = storyIndex(data.stories, data.page.fileSlug);
-      if (idx === -1) {
-        return false;
-      }
-      if (idx === data.stories.length - 1) {
-        return false;
-      }
-      return data.stories[idx + 1];
-    },
+    next: (data) => storyAfter(data.sections, data.page.fileSlug),
   },
 };

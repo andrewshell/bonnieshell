@@ -1,0 +1,96 @@
+[
+  {
+    "title": "Family roots",
+    "stories": [
+      { "slug": "family-ancestry", "title": "How far back can you trace your family ancestry?" },
+      { "slug": "grandparents", "title": "What were your grandparents like?" },
+      { "slug": "part-in-history", "title": "Did anyone in the family play a part in History with a capital h?" }
+    ]
+  },
+  {
+    "title": "Childhood in Chicago",
+    "stories": [
+      { "slug": "pick-your-name", "title": "How did your parents pick your name?" },
+      { "slug": "earliest-memory", "title": "What is one of your earliest childhood memories?" },
+      { "slug": "childhood-accomplishments", "title": "What are some of your childhood accomplishments?" },
+      { "slug": "childhood-accidents", "title": "Did you have any serious accidents as a child?" },
+      { "slug": "parents-argue", "title": "What things did your parents argue about when you were little?" },
+      { "slug": "weekend-tradition", "title": "What was your weekend tradition when you were a kid?" },
+      { "slug": "look-forward", "title": "What did you look forward to the most as a child?" },
+      { "slug": "missing-childhood", "title": "What about being a child do you miss the most?" },
+      { "slug": "life-today", "title": "How is life different today compared to when you were a child?" },
+      { "slug": "inventions", "title": "What inventions have had the biggest impact on your day-to-day life?" }
+    ]
+  },
+  {
+    "title": "Teen years",
+    "stories": [
+      { "slug": "fashion-mortifies-you", "title": "What did you wear when younger that mortifies you now?" },
+      { "slug": "parental-disagreement", "title": "What's something you really disagreed with your parents about?" },
+      { "slug": "favorite-school-subjects", "title": "What were your favorite subjects in high school?" },
+      { "slug": "first-big-trip", "title": "What was your first big trip?" }
+    ]
+  },
+  {
+    "title": "Work, friends and single life",
+    "stories": [
+      { "slug": "changed-moment", "title": "Have you ever had a moment that changed the course of your life?" },
+      { "slug": "bosses", "title": "What were your bosses like?" },
+      { "slug": "stand-up-for-principles", "title": "Have you ever had to stand up for your principles? What was the outcome?" },
+      { "slug": "life-in-the-60s", "title": "What was life like in the 60s?" },
+      { "slug": "funniest-things", "title": "What is one of the funniest things you've ever done?" },
+      { "slug": "stupidest-things", "title": "What is one of the stupidest things you've ever done?" },
+      { "slug": "closest-friends", "title": "Who have been your closest friends throughout the years?" },
+      { "slug": "fabric-shop", "title": "What led to the decision to start your own fabric shop?" }
+    ]
+  },
+  {
+    "title": "Marriage and children",
+    "stories": [
+      { "slug": "best-dates", "title": "What was one of the best dates you've been on?" },
+      { "slug": "marriage-decision", "title": "How did you decide to get married?" },
+      { "slug": "dreams", "title": "Do you have a dream you haven't achieved yet? Will you keep trying?" },
+      { "slug": "best-days", "title": "Tell me about one of the best days you can remember." },
+      { "slug": "parental-advice", "title": "What's one thing you wish you'd known before becoming a parent?" },
+      { "slug": "children", "title": "What aspects of having children didn't turn out the way you expected?" },
+      { "slug": "raising-children", "title": "What is your best advice when it comes to raising children?" }
+    ]
+  },
+  {
+    "title": "Family trials and faith",
+    "stories": [
+      { "slug": "sibling-relationships", "title": "Has your relationship with your siblings changed over the years?" },
+      { "slug": "weaknesses", "title": "What weaknesses do you struggle with the most?" },
+      { "slug": "wish-never-known", "title": "Have you ever found out something you wished you had never known?" },
+      { "slug": "doubted-faith", "title": "Have you ever doubted your faith?" },
+      { "slug": "ghosts", "title": "Do you believe in ghosts? Have you ever encountered one?" }
+    ]
+  },
+  {
+    "title": "Talents and favorites",
+    "stories": [
+      { "slug": "special-talents", "title": "What are some of your special talents?" },
+      { "slug": "best-cooks", "title": "Who are the best cooks in your family?" },
+      { "slug": "favorite-recipes", "title": "What are your favorite recipes, either to cook or to eat?" },
+      { "slug": "children-stories", "title": "What is one of your favorite children's stories?" },
+      { "slug": "favorite-books", "title": "What are your favorite books?" },
+      { "slug": "favorite-movies", "title": "What are your favorite movies?" },
+      { "slug": "favorite-tv-shows", "title": "What are your favorite TV shows?" },
+      { "slug": "famous-people", "title": "What famous people have you met and how did you meet them?" }
+    ]
+  },
+  {
+    "title": "Looking back",
+    "stories": [
+      { "slug": "who-inspires-you", "title": "Who inspires you?" },
+      { "slug": "relationship-advice", "title": "What is your best relationship advice?" },
+      { "slug": "advice-for-20yo-self", "title": "What advice would you give your 20 year old self?" },
+      { "slug": "get-wrong", "title": "What do people get wrong about you?" },
+      { "slug": "worry-about", "title": "What do you worry about?" },
+      { "slug": "trait-improvement", "title": "What is one trait you would most like to improve in yourself?" },
+      { "slug": "dinner-with-anyone", "title": "If you could have dinner with anyone, who would it be?" },
+      { "slug": "most-proud", "title": "What are you most proud of?" },
+      { "slug": "meaning-of-life", "title": "What do you think is the meaning of life?" }
+    ]
+  }
+]
