@@ -38,4 +38,7 @@ I am proud and thankful that I had my best friend, Marge, for over 50 years.
 
 I am proud that I raised a kind and successful son to carry on what I taught him to his amazing daughter.
 
+![Bonnie smiling in a sweatshirt with chickadees on it, holding a sleeping newborn wrapped in a blanket with a footprint pattern](/assets/img/bonnie-baby-granddaughter.jpg)
+*Bonnie with her newborn granddaughter.*
+
 I am proud and thankful that God has given me the health and stamina to make a difference in many lives.
