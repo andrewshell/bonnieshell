@@ -222,6 +222,11 @@ main p > img {
   border-radius: 4px;
 }
 
+/* One with a width of its own would lose its shape. */
+main p > img[width] {
+  max-height: none;
+}
+
 main p > img + em {
   display: block;
   margin-top: 0.6rem;
